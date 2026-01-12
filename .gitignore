@@ -1,0 +1,22 @@
+# Archives
+*.zip
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Project files (when using kit)
+*.py
+*.js
+*.db
+*.sqlite
+__pycache__/
+node_modules/
+venv/
+.env
+!CLAUDE.md
+!.claude/
